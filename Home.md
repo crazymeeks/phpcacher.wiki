@@ -8,7 +8,7 @@
 **Note:**
 This library is in continues development. `Redis` will be supported soon.
 
-**Driver currently supported**  
+**Drivers currently supported**  
 * Files  
 * Apcu  
 
