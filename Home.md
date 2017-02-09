@@ -69,11 +69,5 @@ You can purge the cache by calling
 `$instance->purgeAllCache();`  
 This is usually useful after update & deletion of data  
   
-`Report Bug`
+**Report Bug**
 Email: jeffclaud17@gmail.com
-
-**Author**
-Jeff Claud[jeffclaud17@gmail.com]
-
-**Contributor**
-Aaron Tolentino[aarontolentino123@gmail.com]
