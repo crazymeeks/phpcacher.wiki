@@ -1,4 +1,7 @@
-Welcome to the phpcacher wiki!
+**Welcome to the phpcacher wiki!**  
+  
+
+***
 
 **The PHP caching library**
 
