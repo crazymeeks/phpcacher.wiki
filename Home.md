@@ -55,7 +55,9 @@ E.g `$instance->setKey('your_key', 'your_custom_key')->setItem($data)->expires(6
 **Setting custom expiration**  
 You can also set your custom expiration that will be use by the entire application  
 Just call: `$instance->setExpiration(900);` // expires in 15minutes  
+  
 After this, you can pass 0 in the expires() method.  
+  
 Example: $instance->setKey('user')->setItem($data)->expires(0);  
 
 **Purging the cache** 
