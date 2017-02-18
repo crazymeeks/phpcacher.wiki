@@ -15,6 +15,26 @@ This library is in continues development. `Redis` will be supported soon.
 **Requirements**  
 PHP 5.6 or greater
 
+# What's new?
+Added 4 custom methods for setting cache expiration.  
+``` 
+daily() - expires the cache on daily basis.  
+hourly() - expires the cache every hour.  
+everyThirtyMinutes() - expires the cache every 30minutes.  
+everyFiveMinutes() - expires the cache every 5minutes.  
+
+Example:  
+$cache = new Cacher;  
+  
+//set the driver, for apcu, replace parameter of `setDriver()` method with `apcu`  
+$instance = $cache->setDriver('files');  
+
+//prepare the data to store in the cache  
+$data = array('id' => 1, 'name' => 'John Doe');  
+  
+//Store data to cache and expire every 5 minutes    
+$instance->setKey('your_key')->setItem($data)->everyFiveMinutes();**
+``` 
 **Installation**  
 Using composer  
 Run this code in your cmd: `composer require crazymeeks/phpcacher dev-master`  
