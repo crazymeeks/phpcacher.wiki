@@ -1,14 +1,14 @@
-**Welcome to the phpcacher wiki!**  
+# Welcome to the phpcacher wiki!  
   
 
 ***
 
-**The PHP caching library**
+# The PHP caching library
 
 **Note:**
 This library is in continues development. `Redis` will be supported soon.
 
-**Drivers currently supported**  
+# Drivers currently supported 
 * Files  
 * Apcu  
 
