@@ -24,6 +24,7 @@ everyThirtyMinutes() - expires the cache every 30minutes.
 everyFiveMinutes() - expires the cache every 5minutes.  
 
 Example:  
+Use the the Cacher in your class 
 $cache = new Cacher;  
   
 //set the driver, for apcu, replace parameter of `setDriver()` method with `apcu`  
@@ -33,9 +34,9 @@ $instance = $cache->setDriver('files');
 $data = array('id' => 1, 'name' => 'John Doe');  
   
 //Store data to cache and expire every 5 minutes    
-$instance->setKey('your_key')->setItem($data)->everyFiveMinutes();**
+$instance->setKey('your_key')->setItem($data)->everyFiveMinutes();  
 ``` 
-**Installation**  
+# Installation
 Using composer  
 Run this code in your cmd: `composer require crazymeeks/phpcacher dev-master`  
   
@@ -43,7 +44,7 @@ If this command fails, add this code to your `composer.json` under `require`
 `"crazymeeks/phpcacher": "dev-master"`  
 Then run `composer update` and `composer dump-autoload --optimize` in your cmd/terminal  
 
-**How to use ?**  
+# How to use ? 
 Use the the Cacher in your class  
   
 `use Crazymeeks\PHPCacher\Cacher;`
